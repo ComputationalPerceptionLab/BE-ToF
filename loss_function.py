@@ -62,3 +62,4 @@ class FirstOrderDifferenceLoss(nn.Module):
         total_1st = D0_1st + D1_1st + D2_1st + D3_1st
 
         return total_1st
+ 

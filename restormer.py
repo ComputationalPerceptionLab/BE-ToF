@@ -344,3 +344,4 @@ class Restormer(nn.Module):
         out_dec_level1 = self.decoder_level1(inp_dec_level1)
 
         return latent, out_dec_level3, out_dec_level2, out_dec_level1
+ 

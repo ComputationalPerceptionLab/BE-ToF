@@ -528,3 +528,4 @@ def configure_evaluation_noise(noise_level):
         * dt
         * (incident_photon_rate * number + incident_ambient_photon_rate * 500.0)
     )
+ 
