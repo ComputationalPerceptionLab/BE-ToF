@@ -74,8 +74,6 @@ python test.py \
   --model_dir checkpoints/betof_0_3m.pth
 ```
 
-On PowerShell, place the command on one line or replace each trailing `\` with a backtick.
-
 The `--noise_level` argument controls the simulated signal-to-noise ratio:
 
 | Value | Description |
@@ -83,8 +81,6 @@ The `--noise_level` argument controls the simulated signal-to-noise ratio:
 | `high` | High signal-to-noise ratio |
 | `medium` | Medium signal-to-noise ratio |
 | `low` | Low signal-to-noise ratio |
-
-Noise is sampled during evaluation. To obtain a repeatable evaluation run, pass an explicit seed, for example `--seed 3`. Omitting `--seed` preserves the original stochastic evaluation behavior.
 
 Evaluation prints the average MAE and writes scene, ground-truth, prediction, and error visualizations to:
 
@@ -112,7 +108,3 @@ To initialize the model parameters from an existing checkpoint, add:
 ```bash
 --load_model --model_dir path/to/checkpoint.pth
 ```
-
-Training artifacts are written under `--result_dir`. The best checkpoint is selected using the validation scaled MSE and saved with its depth range, for example `betof_0_3m_best.pth`.
-
-Training and evaluation infer the spatial resolution directly from each input batch. Input height and width must both be divisible by 8.
